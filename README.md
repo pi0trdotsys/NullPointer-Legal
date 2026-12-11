@@ -26,4 +26,4 @@ Stable / low activity
 
 ## License
 
-No license file yet.
+All rights reserved. The legal texts in this repository may not be copied or reused without permission.
